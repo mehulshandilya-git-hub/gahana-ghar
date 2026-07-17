@@ -4,16 +4,233 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Gahana Ghar — Trusted Hallmark Jewellery Store in Jamui, Bihar</title>
-  <meta name="description" content="Gahana Ghar — Premium 100% Hallmark Gold & Diamond Jewellery in Maharaj Ganj, Jamui, Bihar. Bridal collections, necklaces, earrings, bangles & more." />
+  <meta name="description" content="Gahana Ghar — Premium 100% Hallmark Gold & Diamond Jewellery in Maharaj Ganj, Jamui, Bihar." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400;1,500&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
-  <link rel="stylesheet" href="css/styles.css" />
+  <style>
+:root{--white:#fff;--ivory:#FDFBF7;--cream:#F5F0E8;--beige:#E8E0D0;--gold:#C8A24A;--gold-light:#D4B56A;--gold-dark:#A8852E;--gold-gradient:linear-gradient(135deg,#C8A24A 0%,#E0C878 50%,#C8A24A 100%);--gold-gradient-soft:linear-gradient(135deg,#C8A24A15 0%,#C8A24A08 100%);--charcoal:#2D2D2D;--charcoal-light:#3D3D3D;--text-primary:#1A1A1A;--text-secondary:#5A5A5A;--text-muted:#8A8A8A;--border:#E5E0D8;--shadow-sm:0 2px 8px rgba(0,0,0,.04);--shadow-md:0 4px 20px rgba(0,0,0,.06);--shadow-lg:0 8px 40px rgba(0,0,0,.08);--shadow-xl:0 16px 60px rgba(0,0,0,.1);--shadow-gold:0 4px 24px rgba(200,162,74,.18);--radius-sm:8px;--radius-md:12px;--radius-lg:16px;--radius-xl:24px;--radius-full:9999px;--transition:.3s cubic-bezier(.4,0,.2,1);--transition-slow:.5s cubic-bezier(.4,0,.2,1);--font-display:'Playfair Display',Georgia,serif;--font-body:'Poppins',-apple-system,sans-serif;--container-max:1200px;--nav-height:72px}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{font-family:var(--font-body);color:var(--text-primary);background:var(--white);line-height:1.7;overflow-x:hidden;-webkit-font-smoothing:antialiased}
+a{text-decoration:none;color:inherit;transition:var(--transition)}
+ul{list-style:none}
+img{max-width:100%;display:block}
+button{border:none;background:none;cursor:pointer;font-family:inherit}
+#preloader{position:fixed;inset:0;z-index:10000;background:var(--white);display:flex;align-items:center;justify-content:center;transition:opacity .6s,visibility .6s}
+#preloader.hidden{opacity:0;visibility:hidden;pointer-events:none}
+.preloader-inner{text-align:center}
+.preloader-ring{width:48px;height:48px;margin:0 auto 16px;border:3px solid var(--beige);border-top-color:var(--gold);border-radius:50%;animation:spin .8s linear infinite}
+.preloader-text{font-family:var(--font-display);font-size:1.5rem;font-weight:700;background:var(--gold-gradient);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text}
+@keyframes spin{to{transform:rotate(360deg)}}
+.container{max-width:var(--container-max);margin:0 auto;padding:0 20px}
+.gold-text{background:var(--gold-gradient);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:14px 28px;border-radius:var(--radius-full);font-family:var(--font-body);font-size:.9rem;font-weight:600;letter-spacing:.3px;transition:var(--transition);position:relative;overflow:hidden}
+.btn::after{content:'';position:absolute;inset:0;background:linear-gradient(135deg,rgba(255,255,255,.2) 0%,transparent 60%);opacity:0;transition:var(--transition)}
+.btn:hover::after{opacity:1}
+.btn-primary{background:var(--gold-gradient);color:var(--white);box-shadow:var(--shadow-gold)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 8px 32px rgba(200,162,74,.3)}
+.btn-outline{border:2px solid var(--gold);color:var(--gold);background:transparent}
+.btn-outline:hover{background:var(--gold);color:var(--white);transform:translateY(-2px);box-shadow:var(--shadow-gold)}
+.btn-sm{padding:10px 22px;font-size:.82rem}
+.btn-block{width:100%;justify-content:center}
+.top-bar{background:var(--charcoal);color:rgba(255,255,255,.8);font-size:.8rem;padding:8px 0}
+.top-bar-inner{display:flex;justify-content:space-between;align-items:center}
+.top-bar-left{display:flex;align-items:center;gap:12px}
+.top-bar-left a{color:rgba(255,255,255,.9)}
+.top-bar-left a:hover{color:var(--gold)}
+.top-bar-left i{color:var(--gold);margin-right:4px}
+.top-bar-divider{opacity:.3}
+.top-bar-right{display:flex;gap:14px}
+.top-bar-right a{color:rgba(255,255,255,.7);font-size:.85rem}
+.top-bar-right a:hover{color:var(--gold);transform:translateY(-1px)}
+.navbar{position:sticky;top:0;z-index:1000;background:rgba(255,255,255,.92);backdrop-filter:blur(20px);-webkit-backdrop-filter:blur(20px);border-bottom:1px solid rgba(200,162,74,.1);transition:var(--transition)}
+.navbar.scrolled{box-shadow:var(--shadow-md);background:rgba(255,255,255,.97)}
+.nav-inner{display:flex;align-items:center;justify-content:space-between;height:var(--nav-height)}
+.logo{display:flex;align-items:center;gap:10px}
+.logo-icon{width:40px;height:40px;border-radius:var(--radius-md);background:var(--gold-gradient);color:var(--white);display:flex;align-items:center;justify-content:center;font-size:1rem}
+.logo-text{font-family:var(--font-display);font-size:1.35rem;font-weight:700;color:var(--charcoal)}
+.logo-accent{background:var(--gold-gradient);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text}
+.nav-links{display:flex;gap:4px}
+.nav-link{padding:8px 16px;border-radius:var(--radius-full);font-size:.88rem;font-weight:500;color:var(--text-secondary);transition:var(--transition)}
+.nav-link:hover,.nav-link.active{color:var(--gold);background:rgba(200,162,74,.08)}
+.nav-toggle{display:none;flex-direction:column;gap:5px;width:28px;padding:4px 0}
+.nav-toggle span{display:block;height:2px;background:var(--charcoal);border-radius:2px;transition:var(--transition)}
+.nav-toggle.active span:nth-child(1){transform:translateY(7px) rotate(45deg)}
+.nav-toggle.active span:nth-child(2){opacity:0}
+.nav-toggle.active span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+.mobile-menu-overlay{display:none;position:fixed;inset:0;z-index:999;background:rgba(0,0,0,.4);backdrop-filter:blur(4px);opacity:0;transition:var(--transition)}
+.mobile-menu-overlay.active{display:block;opacity:1}
+.hero{position:relative;min-height:92vh;display:flex;align-items:center;overflow:hidden;padding:100px 0 60px}
+.hero-bg{position:absolute;inset:0;z-index:0}
+.hero-bg-gradient{position:absolute;inset:0;background:linear-gradient(135deg,var(--ivory) 0%,var(--white) 40%,#FDF8EE 100%)}
+.hero-pattern{position:absolute;inset:0;opacity:.03;background-image:radial-gradient(var(--gold) 1px,transparent 1px);background-size:30px 30px}
+.hero-inner{position:relative;z-index:1;display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center}
+.hero-badge{display:inline-flex;align-items:center;gap:8px;padding:8px 20px;border-radius:var(--radius-full);background:rgba(200,162,74,.1);color:var(--gold-dark);font-size:.82rem;font-weight:600;margin-bottom:24px;border:1px solid rgba(200,162,74,.2)}
+.hero-badge i{font-size:.75rem}
+.hero-title{font-family:var(--font-display);font-size:clamp(2rem,4vw,3.2rem);font-weight:700;line-height:1.2;color:var(--charcoal);margin-bottom:20px}
+.hero-subtitle{font-size:1.05rem;color:var(--text-secondary);margin-bottom:32px;max-width:500px;line-height:1.8}
+.hero-cta{display:flex;gap:16px;flex-wrap:wrap;margin-bottom:48px}
+.hero-stats{display:flex;gap:32px;align-items:center;flex-wrap:wrap}
+.hero-stat{text-align:center}
+.hero-stat-number{font-family:var(--font-display);font-size:2rem;font-weight:700;color:var(--gold);display:inline}
+.hero-stat-plus{font-family:var(--font-display);font-size:1.4rem;font-weight:700;color:var(--gold)}
+.hero-stat-label{display:block;font-size:.78rem;color:var(--text-muted);font-weight:500;margin-top:2px}
+.hero-stat-divider{width:1px;height:40px;background:var(--border)}
+.hero-visual{position:relative}
+.hero-image-frame{position:relative;border-radius:var(--radius-xl);overflow:hidden;box-shadow:var(--shadow-xl)}
+.hero-image{width:100%;aspect-ratio:4/5;object-fit:cover;display:block}
+.hero-float-card{position:absolute;display:flex;align-items:center;gap:12px;padding:14px 18px;border-radius:var(--radius-lg);background:rgba(255,255,255,.85);backdrop-filter:blur(16px);box-shadow:var(--shadow-lg);border:1px solid rgba(255,255,255,.5);animation:float 4s ease-in-out infinite}
+.hero-float-card i{font-size:1.2rem;color:var(--gold)}
+.hero-float-card strong{display:block;font-size:.82rem;color:var(--charcoal)}
+.hero-float-card small{font-size:.72rem;color:var(--text-muted)}
+.float-card-1{top:20%;left:-20px}
+.float-card-2{bottom:15%;right:-10px;animation-delay:2s}
+@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}
+.hero-scroll-indicator{position:absolute;bottom:30px;left:50%;transform:translateX(-50%);display:flex;flex-direction:column;align-items:center;gap:8px;color:var(--text-muted);font-size:.75rem;z-index:1;animation:bobble 2s ease-in-out infinite}
+@keyframes bobble{0%,100%{transform:translateX(-50%) translateY(0)}50%{transform:translateX(-50%) translateY(6px)}}
+.marquee-section{background:var(--charcoal);padding:14px 0;overflow:hidden}
+.marquee-track{width:100%;overflow:hidden}
+.marquee-content{display:flex;gap:48px;white-space:nowrap;animation:marquee 25s linear infinite}
+.marquee-content span{display:inline-flex;align-items:center;gap:8px;color:rgba(255,255,255,.8);font-size:.85rem;font-weight:500}
+.marquee-content span i{color:var(--gold);font-size:.8rem}
+@keyframes marquee{0%{transform:translateX(0)}100%{transform:translateX(-50%)}}
+.section{padding:100px 0}
+.section-header{text-align:center;max-width:600px;margin:0 auto 60px}
+.section-tag{display:inline-block;padding:6px 18px;border-radius:var(--radius-full);background:rgba(200,162,74,.1);color:var(--gold-dark);font-size:.78rem;font-weight:600;letter-spacing:.5px;text-transform:uppercase;margin-bottom:16px;border:1px solid rgba(200,162,74,.15)}
+.section-title{font-family:var(--font-display);font-size:clamp(1.6rem,3vw,2.4rem);font-weight:700;color:var(--charcoal);margin-bottom:16px;line-height:1.3}
+.section-desc{font-size:.95rem;color:var(--text-secondary);line-height:1.8}
+.collections-section{background:var(--ivory)}
+.collections-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:24px}
+.collection-card{background:var(--white);border-radius:var(--radius-lg);overflow:hidden;border:1px solid var(--border);transition:var(--transition);position:relative}
+.collection-card:hover{transform:translateY(-6px);box-shadow:var(--shadow-lg);border-color:rgba(200,162,74,.3)}
+.collection-card-image{overflow:hidden}
+.collection-card-image img{width:100%;aspect-ratio:4/3;object-fit:cover;display:block;transition:var(--transition-slow)}
+.collection-card:hover .collection-card-image img{transform:scale(1.06)}
+.collection-card-body{padding:20px}
+.collection-card-body h3{font-family:var(--font-display);font-size:1.05rem;font-weight:600;color:var(--charcoal);margin-bottom:4px}
+.collection-card-body p{font-size:.8rem;color:var(--text-muted);margin-bottom:10px}
+.collection-link{display:inline-flex;align-items:center;gap:6px;color:var(--gold);font-size:.82rem;font-weight:600;transition:var(--transition)}
+.collection-link i{transition:var(--transition);font-size:.7rem}
+.collection-card:hover .collection-link i{transform:translateX(4px)}
+.why-section{position:relative;background:var(--white);overflow:hidden}
+.why-bg-accent{position:absolute;top:-200px;right:-200px;width:500px;height:500px;border-radius:50%;background:radial-gradient(circle,rgba(200,162,74,.06) 0%,transparent 70%);pointer-events:none}
+.why-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.why-card{padding:36px 28px;border-radius:var(--radius-lg);background:var(--white);border:1px solid var(--border);transition:var(--transition);text-align:center}
+.why-card:hover{transform:translateY(-6px);box-shadow:var(--shadow-lg);border-color:rgba(200,162,74,.3)}
+.why-card-icon{width:60px;height:60px;border-radius:var(--radius-md);background:var(--gold-gradient-soft);border:1px solid rgba(200,162,74,.15);display:flex;align-items:center;justify-content:center;margin:0 auto 20px;font-size:1.3rem;color:var(--gold);transition:var(--transition)}
+.why-card:hover .why-card-icon{background:var(--gold-gradient);color:var(--white);box-shadow:var(--shadow-gold)}
+.why-card h3{font-family:var(--font-display);font-size:1.05rem;font-weight:600;color:var(--charcoal);margin-bottom:10px}
+.why-card p{font-size:.85rem;color:var(--text-secondary);line-height:1.7}
+.products-section{background:var(--ivory)}
+.products-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:28px}
+.product-card{background:var(--white);border-radius:var(--radius-lg);overflow:hidden;border:1px solid var(--border);transition:var(--transition);position:relative}
+.product-card:hover{transform:translateY(-6px);box-shadow:var(--shadow-xl);border-color:rgba(200,162,74,.3)}
+.product-card-badge{position:absolute;top:16px;left:16px;z-index:2;padding:5px 14px;border-radius:var(--radius-full);background:var(--gold-gradient);color:var(--white);font-size:.72rem;font-weight:600;text-transform:uppercase;letter-spacing:.5px}
+.product-card-badge.new{background:linear-gradient(135deg,#2D8A4E,#3CA55E)}
+.product-wishlist{position:absolute;top:16px;right:16px;z-index:2;width:36px;height:36px;border-radius:50%;background:rgba(255,255,255,.9);backdrop-filter:blur(8px);display:flex;align-items:center;justify-content:center;color:var(--text-muted);font-size:.85rem;transition:var(--transition);border:1px solid rgba(0,0,0,.05)}
+.product-wishlist:hover,.product-wishlist.active{color:#E25555;background:var(--white);box-shadow:var(--shadow-sm)}
+.product-wishlist.active i{font-weight:900}
+.product-card-image{overflow:hidden}
+.product-card-image img{width:100%;aspect-ratio:1/1;object-fit:cover;display:block;transition:var(--transition-slow)}
+.product-card:hover .product-card-image img{transform:scale(1.06)}
+.product-card-body{padding:20px}
+.product-category{font-size:.72rem;font-weight:600;color:var(--gold);text-transform:uppercase;letter-spacing:.8px}
+.product-name{font-family:var(--font-display);font-size:1.1rem;font-weight:600;color:var(--charcoal);margin:6px 0 10px}
+.product-price{font-size:.85rem;color:var(--text-secondary);margin-bottom:16px}
+.product-price strong{color:var(--gold-dark);font-size:1rem}
+.offers-section{background:var(--white)}
+.offers-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.glass-card{background:rgba(255,255,255,.6);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);border:1px solid rgba(200,162,74,.15);border-radius:var(--radius-lg)}
+.offer-card{padding:36px 28px;text-align:center;transition:var(--transition);position:relative;overflow:hidden}
+.offer-card::before{content:'';position:absolute;top:0;left:0;right:0;height:3px;background:var(--gold-gradient)}
+.offer-card:hover{transform:translateY(-6px);box-shadow:var(--shadow-lg)}
+.offer-icon{width:56px;height:56px;border-radius:var(--radius-md);background:var(--gold-gradient);color:var(--white);display:flex;align-items:center;justify-content:center;margin:0 auto 20px;font-size:1.2rem;box-shadow:var(--shadow-gold)}
+.offer-card h3{font-family:var(--font-display);font-size:1.1rem;font-weight:600;color:var(--charcoal);margin-bottom:10px}
+.offer-card p{font-size:.85rem;color:var(--text-secondary);margin-bottom:20px;line-height:1.7}
+.offer-card p strong{color:var(--gold-dark)}
+.testimonials-section{background:var(--ivory)}
+.rating-banner{display:flex;align-items:center;justify-content:center;gap:16px;padding:20px 32px;border-radius:var(--radius-full);background:var(--white);border:1px solid var(--border);max-width:400px;margin:0 auto 48px;box-shadow:var(--shadow-sm)}
+.rating-stars{color:var(--gold);font-size:1rem}
+.rating-banner strong{font-size:1.1rem;color:var(--charcoal)}
+.rating-banner span{font-size:.82rem;color:var(--text-muted)}
+.testimonials-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.testimonial-card{background:var(--white);border-radius:var(--radius-lg);padding:32px 28px;border:1px solid var(--border);transition:var(--transition)}
+.testimonial-card:hover{transform:translateY(-4px);box-shadow:var(--shadow-lg);border-color:rgba(200,162,74,.2)}
+.testimonial-stars{color:var(--gold);font-size:.85rem;margin-bottom:16px}
+.testimonial-text{font-size:.9rem;color:var(--text-secondary);line-height:1.8;margin-bottom:20px;font-style:italic}
+.testimonial-author{display:flex;align-items:center;gap:12px}
+.testimonial-avatar{width:42px;height:42px;border-radius:50%;background:var(--gold-gradient);color:var(--white);display:flex;align-items:center;justify-content:center;font-weight:700;font-size:.85rem}
+.testimonial-author strong{display:block;font-size:.88rem;color:var(--charcoal)}
+.testimonial-author small{font-size:.75rem;color:var(--text-muted)}
+.about-section{background:var(--white)}
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center}
+.about-image-frame{position:relative}
+.about-image{width:100%;aspect-ratio:4/5;border-radius:var(--radius-xl);object-fit:cover;display:block;box-shadow:var(--shadow-lg)}
+.about-experience-badge{position:absolute;bottom:-20px;right:-20px;width:100px;height:100px;border-radius:50%;background:var(--gold-gradient);color:var(--white);display:flex;flex-direction:column;align-items:center;justify-content:center;box-shadow:var(--shadow-gold)}
+.about-exp-number{font-family:var(--font-display);font-size:1.6rem;font-weight:700;line-height:1}
+.about-exp-label{font-size:.6rem;font-weight:500;text-align:center;line-height:1.2}
+.about-content .section-tag{margin-bottom:12px}
+.about-content .section-title{text-align:left;margin-bottom:20px}
+.about-content p{font-size:.92rem;color:var(--text-secondary);margin-bottom:16px;line-height:1.8}
+.about-features{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:24px 0 32px}
+.about-feature{display:flex;align-items:center;gap:8px;font-size:.85rem;color:var(--text-primary);font-weight:500}
+.about-feature i{color:var(--gold);font-size:.85rem}
+.contact-section{background:var(--ivory)}
+.contact-grid{display:grid;grid-template-columns:1fr 1.2fr;gap:40px;align-items:start}
+.contact-info-card{padding:0;border-radius:var(--radius-xl);overflow:hidden}
+.gold-card{background:var(--charcoal);color:var(--white);border:none}
+.contact-card-header{padding:28px 32px;background:rgba(255,255,255,.05);border-bottom:1px solid rgba(255,255,255,.08)}
+.contact-logo{display:flex;align-items:center;gap:10px;font-family:var(--font-display);font-size:1.3rem;font-weight:700}
+.contact-logo i{color:var(--gold)}
+.contact-details{padding:28px 32px}
+.contact-detail{display:flex;gap:16px;margin-bottom:24px}
+.contact-detail:last-child{margin-bottom:0}
+.contact-detail-icon{width:40px;height:40px;min-width:40px;border-radius:var(--radius-md);background:rgba(200,162,74,.15);display:flex;align-items:center;justify-content:center;color:var(--gold);font-size:.9rem}
+.contact-detail strong{display:block;font-size:.82rem;font-weight:600;color:rgba(255,255,255,.6);margin-bottom:4px;text-transform:uppercase;letter-spacing:.5px}
+.contact-detail p{font-size:.9rem;color:rgba(255,255,255,.9);line-height:1.6}
+.contact-detail p a{color:var(--gold)}
+.contact-detail p a:hover{text-decoration:underline}
+.gold-card .btn-primary{margin:24px 32px 32px;width:calc(100% - 64px)}
+.map-container{border-radius:var(--radius-xl);overflow:hidden;height:100%;min-height:450px;background:var(--cream);border:1px solid var(--border);box-shadow:var(--shadow-md)}
+.map-container iframe{width:100%;height:100%;min-height:450px}
+.whatsapp-fab{position:fixed;bottom:28px;right:28px;z-index:900;width:56px;height:56px;border-radius:50%;background:#25D366;color:var(--white);display:flex;align-items:center;justify-content:center;font-size:1.5rem;box-shadow:0 4px 20px rgba(37,211,102,.35);transition:var(--transition)}
+.whatsapp-fab:hover{transform:scale(1.1);box-shadow:0 6px 28px rgba(37,211,102,.45)}
+.whatsapp-fab-tooltip{position:absolute;right:68px;top:50%;transform:translateY(-50%);background:var(--charcoal);color:var(--white);padding:6px 14px;border-radius:var(--radius-sm);font-size:.78rem;font-weight:500;white-space:nowrap;opacity:0;pointer-events:none;transition:var(--transition)}
+.whatsapp-fab:hover .whatsapp-fab-tooltip{opacity:1}
+.back-to-top{position:fixed;bottom:28px;right:96px;z-index:900;width:44px;height:44px;border-radius:50%;background:var(--white);color:var(--gold);border:1px solid var(--border);display:flex;align-items:center;justify-content:center;font-size:.85rem;box-shadow:var(--shadow-md);opacity:0;visibility:hidden;transform:translateY(20px);transition:var(--transition)}
+.back-to-top.visible{opacity:1;visibility:visible;transform:translateY(0)}
+.back-to-top:hover{background:var(--gold);color:var(--white);border-color:var(--gold);transform:translateY(-2px)}
+.footer{background:var(--charcoal);color:rgba(255,255,255,.7)}
+.footer-top{padding:80px 0 40px}
+.footer-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr 1.2fr;gap:40px}
+.footer-brand p{font-size:.85rem;line-height:1.8;margin-top:16px}
+.footer-logo{margin-bottom:4px}
+.footer-logo .logo-text{color:var(--white)}
+.footer-social{display:flex;gap:12px;margin-top:20px}
+.footer-social a{width:38px;height:38px;border-radius:50%;background:rgba(255,255,255,.08);display:flex;align-items:center;justify-content:center;color:rgba(255,255,255,.6);font-size:.9rem;transition:var(--transition);border:1px solid rgba(255,255,255,.06)}
+.footer-social a:hover{background:var(--gold);color:var(--white);border-color:var(--gold);transform:translateY(-2px)}
+.footer-links h4,.footer-contact h4{font-family:var(--font-display);font-size:1rem;font-weight:600;color:var(--white);margin-bottom:20px}
+.footer-links ul{display:flex;flex-direction:column;gap:10px}
+.footer-links a{font-size:.85rem;color:rgba(255,255,255,.6);transition:var(--transition)}
+.footer-links a:hover{color:var(--gold);padding-left:4px}
+.footer-contact-item{display:flex;align-items:flex-start;gap:10px;margin-bottom:14px;font-size:.85rem}
+.footer-contact-item i{color:var(--gold);margin-top:3px;font-size:.8rem}
+.footer-contact-item a{color:rgba(255,255,255,.7)}
+.footer-contact-item a:hover{color:var(--gold)}
+.footer-wa-btn{margin-top:16px}
+.footer-bottom{padding:20px 0;border-top:1px solid rgba(255,255,255,.08)}
+.footer-bottom-inner{display:flex;justify-content:space-between;font-size:.8rem;color:rgba(255,255,255,.4)}
+.fade-in-up{opacity:0;transform:translateY(30px);transition:opacity .7s cubic-bezier(.4,0,.2,1),transform .7s cubic-bezier(.4,0,.2,1)}
+.fade-in-up.visible{opacity:1;transform:translateY(0)}
+@media(max-width:1024px){.hero-inner{grid-template-columns:1fr;text-align:center}.hero-subtitle{margin-left:auto;margin-right:auto}.hero-cta{justify-content:center}.hero-stats{justify-content:center}.hero-visual{max-width:500px;margin:40px auto 0}.hero-scroll-indicator{display:none}.collections-grid{grid-template-columns:repeat(3,1fr)}.why-grid{grid-template-columns:repeat(2,1fr)}.products-grid{grid-template-columns:repeat(2,1fr)}.offers-grid{grid-template-columns:repeat(2,1fr)}.offers-grid .offer-card:last-child{grid-column:1/-1;max-width:400px;margin:0 auto;width:100%}.testimonials-grid{grid-template-columns:repeat(2,1fr)}.testimonials-grid .testimonial-card:last-child{grid-column:1/-1;max-width:500px;margin:0 auto;width:100%}.about-grid{grid-template-columns:1fr;gap:40px}.about-content .section-title{text-align:center}.about-content{text-align:center}.about-features{justify-items:center}.about-content .btn{margin:0 auto}.contact-grid{grid-template-columns:1fr}.footer-grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:768px){:root{--nav-height:64px}.top-bar{display:none}.nav-links{position:fixed;top:0;right:-300px;width:280px;height:100vh;background:var(--white);z-index:1001;flex-direction:column;padding:80px 24px 24px;gap:4px;box-shadow:-4px 0 20px rgba(0,0,0,.1);transition:var(--transition)}.nav-links.active{right:0}.nav-toggle{display:flex}.hero{min-height:auto;padding:120px 0 60px}.hero-title{font-size:1.8rem}.hero-stats{gap:20px}.hero-stat-number{font-size:1.5rem}.hero-float-card{display:none}.section{padding:64px 0}.section-header{margin-bottom:40px}.collections-grid{grid-template-columns:repeat(2,1fr);gap:16px}.why-grid{grid-template-columns:1fr}.products-grid{grid-template-columns:1fr;max-width:400px;margin:0 auto}.offers-grid{grid-template-columns:1fr}.offers-grid .offer-card:last-child{max-width:none}.testimonials-grid{grid-template-columns:1fr}.testimonials-grid .testimonial-card:last-child{max-width:none}.rating-banner{flex-wrap:wrap;justify-content:center}.map-container{min-height:300px}.map-container iframe{min-height:300px}.footer-grid{grid-template-columns:1fr;gap:32px}.footer-bottom-inner{flex-direction:column;text-align:center;gap:4px}.whatsapp-fab{bottom:20px;right:20px}.back-to-top{bottom:20px;right:84px}}
+@media(max-width:480px){.container{padding:0 16px}.hero{padding:100px 0 40px}.hero-title{font-size:1.5rem}.hero-subtitle{font-size:.92rem}.hero-cta{flex-direction:column;align-items:center}.hero-cta .btn{width:100%;max-width:260px;justify-content:center}.hero-stats{flex-direction:column;gap:16px}.hero-stat-divider{width:40px;height:1px}.collections-grid{grid-template-columns:1fr;max-width:340px;margin:0 auto}.section-title{font-size:1.4rem}}
+  </style>
 </head>
 <body>
 
-  <!-- Preloader -->
   <div id="preloader">
     <div class="preloader-inner">
       <div class="preloader-ring"></div>
@@ -21,7 +238,6 @@
     </div>
   </div>
 
-  <!-- Top Bar -->
   <div class="top-bar">
     <div class="container top-bar-inner">
       <div class="top-bar-left">
@@ -37,7 +253,6 @@
     </div>
   </div>
 
-  <!-- Navigation -->
   <nav class="navbar" id="navbar">
     <div class="container nav-inner">
       <a href="#hero" class="logo">
@@ -59,10 +274,8 @@
     </div>
   </nav>
 
-  <!-- Mobile Menu Overlay -->
   <div class="mobile-menu-overlay" id="mobileMenuOverlay"></div>
 
-  <!-- Hero Section -->
   <section class="hero" id="hero">
     <div class="hero-bg">
       <div class="hero-bg-gradient"></div>
@@ -70,63 +283,32 @@
     </div>
     <div class="container hero-inner">
       <div class="hero-content fade-in-up">
-        <div class="hero-badge">
-          <i class="fas fa-certificate"></i> Certified Hallmark Jewellery
-        </div>
+        <div class="hero-badge"><i class="fas fa-certificate"></i> Certified Hallmark Jewellery</div>
         <h1 class="hero-title">Timeless Hallmark Jewellery for Every Celebration</h1>
         <p class="hero-subtitle">Trusted by families in Jamui with certified hallmark gold jewellery — crafted with love, designed for generations.</p>
         <div class="hero-cta">
-          <a href="#collections" class="btn btn-primary">
-            <i class="fas fa-gem"></i> Explore Collection
-          </a>
-          <a href="#contact" class="btn btn-outline">
-            <i class="fas fa-map-marker-alt"></i> Visit Store
-          </a>
+          <a href="#collections" class="btn btn-primary"><i class="fas fa-gem"></i> Explore Collection</a>
+          <a href="#contact" class="btn btn-outline"><i class="fas fa-map-marker-alt"></i> Visit Store</a>
         </div>
         <div class="hero-stats">
-          <div class="hero-stat">
-            <span class="hero-stat-number" data-count="15">0</span><span class="hero-stat-plus">+</span>
-            <span class="hero-stat-label">Years Trust</span>
-          </div>
+          <div class="hero-stat"><span class="hero-stat-number" data-count="15">0</span><span class="hero-stat-plus">+</span><span class="hero-stat-label">Years Trust</span></div>
           <div class="hero-stat-divider"></div>
-          <div class="hero-stat">
-            <span class="hero-stat-number" data-count="10000">0</span><span class="hero-stat-plus">+</span>
-            <span class="hero-stat-label">Happy Families</span>
-          </div>
+          <div class="hero-stat"><span class="hero-stat-number" data-count="10000">0</span><span class="hero-stat-plus">+</span><span class="hero-stat-label">Happy Families</span></div>
           <div class="hero-stat-divider"></div>
-          <div class="hero-stat">
-            <span class="hero-stat-number" data-count="100">0</span><span class="hero-stat-plus">%</span>
-            <span class="hero-stat-label">Hallmark Certified</span>
-          </div>
+          <div class="hero-stat"><span class="hero-stat-number" data-count="100">0</span><span class="hero-stat-plus">%</span><span class="hero-stat-label">Hallmark Certified</span></div>
         </div>
       </div>
       <div class="hero-visual fade-in-up" style="animation-delay:.2s">
         <div class="hero-image-frame">
           <img src="https://images.unsplash.com/photo-1769500805415-0f9485e70e5b?auto=format&fit=crop&w=800&q=80" alt="Indian bride wearing traditional gold jewellery" class="hero-image" />
-          <div class="hero-float-card float-card-1">
-            <i class="fas fa-award"></i>
-            <div>
-              <strong>BIS Hallmark</strong>
-              <small>Certified Gold</small>
-            </div>
-          </div>
-          <div class="hero-float-card float-card-2">
-            <i class="fas fa-heart"></i>
-            <div>
-              <strong>4.5★ Rating</strong>
-              <small>Google Reviews</small>
-            </div>
-          </div>
+          <div class="hero-float-card float-card-1"><i class="fas fa-award"></i><div><strong>BIS Hallmark</strong><small>Certified Gold</small></div></div>
+          <div class="hero-float-card float-card-2"><i class="fas fa-heart"></i><div><strong>4.5★ Rating</strong><small>Google Reviews</small></div></div>
         </div>
       </div>
     </div>
-    <div class="hero-scroll-indicator">
-      <span>Scroll to explore</span>
-      <i class="fas fa-chevron-down"></i>
-    </div>
+    <div class="hero-scroll-indicator"><span>Scroll to explore</span><i class="fas fa-chevron-down"></i></div>
   </section>
 
-  <!-- Marquee Banner -->
   <div class="marquee-section">
     <div class="marquee-track">
       <div class="marquee-content">
@@ -144,7 +326,6 @@
     </div>
   </div>
 
-  <!-- Collections Section -->
   <section class="section collections-section" id="collections">
     <div class="container">
       <div class="section-header fade-in-up">
@@ -153,91 +334,18 @@
         <p class="section-desc">From timeless classics to contemporary designs — find the perfect piece for every occasion.</p>
       </div>
       <div class="collections-grid">
-        <a href="#contact" class="collection-card fade-in-up" style="animation-delay:.05s">
-          <div class="collection-card-image">
-            <img src="https://images.unsplash.com/photo-1758995115682-1452a1a9e35b?auto=format&fit=crop&w=600&q=80" alt="Gold Jewellery Collection" loading="lazy" />
-          </div>
-          <div class="collection-card-body">
-            <h3>Gold Jewellery</h3>
-            <p>Pure 22K gold designs</p>
-            <span class="collection-link">Explore <i class="fas fa-arrow-right"></i></span>
-          </div>
-        </a>
-        <a href="#contact" class="collection-card fade-in-up" style="animation-delay:.1s">
-          <div class="collection-card-image">
-            <img src="https://images.unsplash.com/photo-1779253688787-7d860ad39fe0?auto=format&fit=crop&w=600&q=80" alt="Bridal Jewellery Collection" loading="lazy" />
-          </div>
-          <div class="collection-card-body">
-            <h3>Bridal Collection</h3>
-            <p>Exclusive wedding sets</p>
-            <span class="collection-link">Explore <i class="fas fa-arrow-right"></i></span>
-          </div>
-        </a>
-        <a href="#contact" class="collection-card fade-in-up" style="animation-delay:.15s">
-          <div class="collection-card-image">
-            <img src="https://images.unsplash.com/photo-1739194840257-0035eaafc61e?auto=format&fit=crop&w=600&q=80" alt="Necklaces Collection" loading="lazy" />
-          </div>
-          <div class="collection-card-body">
-            <h3>Necklaces</h3>
-            <p>Elegant neck pieces</p>
-            <span class="collection-link">Explore <i class="fas fa-arrow-right"></i></span>
-          </div>
-        </a>
-        <a href="#contact" class="collection-card fade-in-up" style="animation-delay:.2s">
-          <div class="collection-card-image">
-            <img src="https://images.unsplash.com/photo-1694062045776-f48d9b6de57e?auto=format&fit=crop&w=600&q=80" alt="Earrings Collection" loading="lazy" />
-          </div>
-          <div class="collection-card-body">
-            <h3>Earrings</h3>
-            <p>Stunning ear jewellery</p>
-            <span class="collection-link">Explore <i class="fas fa-arrow-right"></i></span>
-          </div>
-        </a>
-        <a href="#contact" class="collection-card fade-in-up" style="animation-delay:.25s">
-          <div class="collection-card-image">
-            <img src="https://images.unsplash.com/photo-1758995116383-f51775896add?auto=format&fit=crop&w=600&q=80" alt="Bangles Collection" loading="lazy" />
-          </div>
-          <div class="collection-card-body">
-            <h3>Bangles</h3>
-            <p>Traditional & modern</p>
-            <span class="collection-link">Explore <i class="fas fa-arrow-right"></i></span>
-          </div>
-        </a>
-        <a href="#contact" class="collection-card fade-in-up" style="animation-delay:.3s">
-          <div class="collection-card-image">
-            <img src="https://images.unsplash.com/photo-1678924721537-9d7902389c8e?auto=format&fit=crop&w=600&q=80" alt="Rings Collection" loading="lazy" />
-          </div>
-          <div class="collection-card-body">
-            <h3>Rings</h3>
-            <p>Everyday & occasion</p>
-            <span class="collection-link">Explore <i class="fas fa-arrow-right"></i></span>
-          </div>
-        </a>
-        <a href="#contact" class="collection-card fade-in-up" style="animation-delay:.35s">
-          <div class="collection-card-image">
-            <img src="https://images.unsplash.com/photo-1758995115518-26f90aa61b97?auto=format&fit=crop&w=600&q=80" alt="Mangalsutra Collection" loading="lazy" />
-          </div>
-          <div class="collection-card-body">
-            <h3>Mangalsutra</h3>
-            <p>Sacred designs</p>
-            <span class="collection-link">Explore <i class="fas fa-arrow-right"></i></span>
-          </div>
-        </a>
-        <a href="#contact" class="collection-card fade-in-up" style="animation-delay:.4s">
-          <div class="collection-card-image">
-            <img src="https://images.unsplash.com/photo-1677913842001-3941986ca979?auto=format&fit=crop&w=600&q=80" alt="Silver Jewellery Collection" loading="lazy" />
-          </div>
-          <div class="collection-card-body">
-            <h3>Silver Jewellery</h3>
-            <p>Elegant silver pieces</p>
-            <span class="collection-link">Explore <i class="fas fa-arrow-right"></i></span>
-          </div>
-        </a>
+        <a href="#contact" class="collection-card fade-in-up" style="animation-delay:.05s"><div class="collection-card-image"><img src="https://images.unsplash.com/photo-1758995115682-1452a1a9e35b?auto=format&fit=crop&w=600&q=80" alt="Gold Jewellery" loading="lazy" /></div><div class="collection-card-body"><h3>Gold Jewellery</h3><p>Pure 22K gold designs</p><span class="collection-link">Explore <i class="fas fa-arrow-right"></i></span></div></a>
+        <a href="#contact" class="collection-card fade-in-up" style="animation-delay:.1s"><div class="collection-card-image"><img src="https://images.unsplash.com/photo-1779253688787-7d860ad39fe0?auto=format&fit=crop&w=600&q=80" alt="Bridal Collection" loading="lazy" /></div><div class="collection-card-body"><h3>Bridal Collection</h3><p>Exclusive wedding sets</p><span class="collection-link">Explore <i class="fas fa-arrow-right"></i></span></div></a>
+        <a href="#contact" class="collection-card fade-in-up" style="animation-delay:.15s"><div class="collection-card-image"><img src="https://images.unsplash.com/photo-1739194840257-0035eaafc61e?auto=format&fit=crop&w=600&q=80" alt="Necklaces" loading="lazy" /></div><div class="collection-card-body"><h3>Necklaces</h3><p>Elegant neck pieces</p><span class="collection-link">Explore <i class="fas fa-arrow-right"></i></span></div></a>
+        <a href="#contact" class="collection-card fade-in-up" style="animation-delay:.2s"><div class="collection-card-image"><img src="https://images.unsplash.com/photo-1694062045776-f48d9b6de57e?auto=format&fit=crop&w=600&q=80" alt="Earrings" loading="lazy" /></div><div class="collection-card-body"><h3>Earrings</h3><p>Stunning ear jewellery</p><span class="collection-link">Explore <i class="fas fa-arrow-right"></i></span></div></a>
+        <a href="#contact" class="collection-card fade-in-up" style="animation-delay:.25s"><div class="collection-card-image"><img src="https://images.unsplash.com/photo-1758995116383-f51775896add?auto=format&fit=crop&w=600&q=80" alt="Bangles" loading="lazy" /></div><div class="collection-card-body"><h3>Bangles</h3><p>Traditional & modern</p><span class="collection-link">Explore <i class="fas fa-arrow-right"></i></span></div></a>
+        <a href="#contact" class="collection-card fade-in-up" style="animation-delay:.3s"><div class="collection-card-image"><img src="https://images.unsplash.com/photo-1678924721537-9d7902389c8e?auto=format&fit=crop&w=600&q=80" alt="Rings" loading="lazy" /></div><div class="collection-card-body"><h3>Rings</h3><p>Everyday & occasion</p><span class="collection-link">Explore <i class="fas fa-arrow-right"></i></span></div></a>
+        <a href="#contact" class="collection-card fade-in-up" style="animation-delay:.35s"><div class="collection-card-image"><img src="https://images.unsplash.com/photo-1758995115518-26f90aa61b97?auto=format&fit=crop&w=600&q=80" alt="Mangalsutra" loading="lazy" /></div><div class="collection-card-body"><h3>Mangalsutra</h3><p>Sacred designs</p><span class="collection-link">Explore <i class="fas fa-arrow-right"></i></span></div></a>
+        <a href="#contact" class="collection-card fade-in-up" style="animation-delay:.4s"><div class="collection-card-image"><img src="https://images.unsplash.com/photo-1677913842001-3941986ca979?auto=format&fit=crop&w=600&q=80" alt="Silver Jewellery" loading="lazy" /></div><div class="collection-card-body"><h3>Silver Jewellery</h3><p>Elegant silver pieces</p><span class="collection-link">Explore <i class="fas fa-arrow-right"></i></span></div></a>
       </div>
     </div>
   </section>
 
-  <!-- Why Choose Us -->
   <section class="section why-section" id="hallmark">
     <div class="why-bg-accent"></div>
     <div class="container">
@@ -247,41 +355,16 @@
         <p class="section-desc">For over 15 years, we've been the trusted jeweller for families across Jamui, Bihar.</p>
       </div>
       <div class="why-grid">
-        <div class="why-card fade-in-up" style="animation-delay:.05s">
-          <div class="why-card-icon"><i class="fas fa-certificate"></i></div>
-          <h3>100% Hallmark Jewellery</h3>
-          <p>Every piece is BIS hallmark certified, guaranteeing the purity and authenticity you deserve.</p>
-        </div>
-        <div class="why-card fade-in-up" style="animation-delay:.1s">
-          <div class="why-card-icon"><i class="fas fa-store"></i></div>
-          <h3>Trusted Local Store</h3>
-          <p>A beloved neighbourhood jeweller serving the community of Maharaj Ganj with pride.</p>
-        </div>
-        <div class="why-card fade-in-up" style="animation-delay:.15s">
-          <div class="why-card-icon"><i class="fas fa-crown"></i></div>
-          <h3>Premium Craftsmanship</h3>
-          <p>Master artisans create each piece with meticulous attention to detail and unmatched quality.</p>
-        </div>
-        <div class="why-card fade-in-up" style="animation-delay:.2s">
-          <div class="why-card-icon"><i class="fas fa-heart"></i></div>
-          <h3>Wedding Specialists</h3>
-          <p>From engagement to wedding day — complete bridal jewellery solutions for your big day.</p>
-        </div>
-        <div class="why-card fade-in-up" style="animation-delay:.25s">
-          <div class="why-card-icon"><i class="fas fa-tags"></i></div>
-          <h3>Fair Pricing</h3>
-          <p>Transparent pricing with no hidden charges — maximum value for your investment.</p>
-        </div>
-        <div class="why-card fade-in-up" style="animation-delay:.3s">
-          <div class="why-card-icon"><i class="fas fa-smile"></i></div>
-          <h3>Friendly Service</h3>
-          <p>Warm, personal service that makes every visit a delightful experience.</p>
-        </div>
+        <div class="why-card fade-in-up" style="animation-delay:.05s"><div class="why-card-icon"><i class="fas fa-certificate"></i></div><h3>100% Hallmark Jewellery</h3><p>Every piece is BIS hallmark certified, guaranteeing the purity and authenticity you deserve.</p></div>
+        <div class="why-card fade-in-up" style="animation-delay:.1s"><div class="why-card-icon"><i class="fas fa-store"></i></div><h3>Trusted Local Store</h3><p>A beloved neighbourhood jeweller serving the community of Maharaj Ganj with pride.</p></div>
+        <div class="why-card fade-in-up" style="animation-delay:.15s"><div class="why-card-icon"><i class="fas fa-crown"></i></div><h3>Premium Craftsmanship</h3><p>Master artisans create each piece with meticulous attention to detail and unmatched quality.</p></div>
+        <div class="why-card fade-in-up" style="animation-delay:.2s"><div class="why-card-icon"><i class="fas fa-heart"></i></div><h3>Wedding Specialists</h3><p>From engagement to wedding day — complete bridal jewellery solutions for your big day.</p></div>
+        <div class="why-card fade-in-up" style="animation-delay:.25s"><div class="why-card-icon"><i class="fas fa-tags"></i></div><h3>Fair Pricing</h3><p>Transparent pricing with no hidden charges — maximum value for your investment.</p></div>
+        <div class="why-card fade-in-up" style="animation-delay:.3s"><div class="why-card-icon"><i class="fas fa-smile"></i></div><h3>Friendly Service</h3><p>Warm, personal service that makes every visit a delightful experience.</p></div>
       </div>
     </div>
   </section>
 
-  <!-- Featured Products -->
   <section class="section products-section" id="products">
     <div class="container">
       <div class="section-header fade-in-up">
@@ -293,128 +376,51 @@
         <div class="product-card fade-in-up" style="animation-delay:.05s">
           <div class="product-card-badge">Bestseller</div>
           <button class="product-wishlist" aria-label="Add to wishlist"><i class="far fa-heart"></i></button>
-          <div class="product-card-image">
-            <img src="https://images.unsplash.com/photo-1758995115518-26f90aa61b97?auto=format&fit=crop&w=600&q=80" alt="Royal Gold Choker Set" loading="lazy" />
-          </div>
-          <div class="product-card-body">
-            <span class="product-category">Necklace</span>
-            <h3 class="product-name">Royal Gold Choker Set</h3>
-            <p class="product-price">Starting at <strong>₹45,000</strong></p>
-            <a href="https://wa.me/919939108252?text=Hi! I'm interested in the Royal Gold Choker Set." class="btn btn-primary btn-sm" target="_blank">
-              <i class="fab fa-whatsapp"></i> Enquire Now
-            </a>
-          </div>
+          <div class="product-card-image"><img src="https://images.unsplash.com/photo-1758995115518-26f90aa61b97?auto=format&fit=crop&w=600&q=80" alt="Royal Gold Choker Set" loading="lazy" /></div>
+          <div class="product-card-body"><span class="product-category">Necklace</span><h3 class="product-name">Royal Gold Choker Set</h3><p class="product-price">Starting at <strong>₹45,000</strong></p><a href="https://wa.me/919939108252?text=Hi! I'm interested in the Royal Gold Choker Set." class="btn btn-primary btn-sm" target="_blank"><i class="fab fa-whatsapp"></i> Enquire Now</a></div>
         </div>
         <div class="product-card fade-in-up" style="animation-delay:.1s">
           <div class="product-card-badge new">New</div>
           <button class="product-wishlist" aria-label="Add to wishlist"><i class="far fa-heart"></i></button>
-          <div class="product-card-image">
-            <img src="https://images.unsplash.com/photo-1769500805415-0f9485e70e5b?auto=format&fit=crop&w=600&q=80" alt="Bridal Kundan Haar Set" loading="lazy" />
-          </div>
-          <div class="product-card-body">
-            <span class="product-category">Bridal Set</span>
-            <h3 class="product-name">Bridal Kundan Haar Set</h3>
-            <p class="product-price">Starting at <strong>₹1,25,000</strong></p>
-            <a href="https://wa.me/919939108252?text=Hi! I'm interested in the Bridal Kundan Haar Set." class="btn btn-primary btn-sm" target="_blank">
-              <i class="fab fa-whatsapp"></i> Enquire Now
-            </a>
-          </div>
+          <div class="product-card-image"><img src="https://images.unsplash.com/photo-1769500805415-0f9485e70e5b?auto=format&fit=crop&w=600&q=80" alt="Bridal Kundan Haar Set" loading="lazy" /></div>
+          <div class="product-card-body"><span class="product-category">Bridal Set</span><h3 class="product-name">Bridal Kundan Haar Set</h3><p class="product-price">Starting at <strong>₹1,25,000</strong></p><a href="https://wa.me/919939108252?text=Hi! I'm interested in the Bridal Kundan Haar Set." class="btn btn-primary btn-sm" target="_blank"><i class="fab fa-whatsapp"></i> Enquire Now</a></div>
         </div>
         <div class="product-card fade-in-up" style="animation-delay:.15s">
           <button class="product-wishlist" aria-label="Add to wishlist"><i class="far fa-heart"></i></button>
-          <div class="product-card-image">
-            <img src="https://images.unsplash.com/photo-1694062045776-f48d9b6de57e?auto=format&fit=crop&w=600&q=80" alt="Gold Jhumka Earrings" loading="lazy" />
-          </div>
-          <div class="product-card-body">
-            <span class="product-category">Earrings</span>
-            <h3 class="product-name">Gold Jhumka Earrings</h3>
-            <p class="product-price">Starting at <strong>₹18,500</strong></p>
-            <a href="https://wa.me/919939108252?text=Hi! I'm interested in the Gold Jhumka Earrings." class="btn btn-primary btn-sm" target="_blank">
-              <i class="fab fa-whatsapp"></i> Enquire Now
-            </a>
-          </div>
+          <div class="product-card-image"><img src="https://images.unsplash.com/photo-1694062045776-f48d9b6de57e?auto=format&fit=crop&w=600&q=80" alt="Gold Jhumka Earrings" loading="lazy" /></div>
+          <div class="product-card-body"><span class="product-category">Earrings</span><h3 class="product-name">Gold Jhumka Earrings</h3><p class="product-price">Starting at <strong>₹18,500</strong></p><a href="https://wa.me/919939108252?text=Hi! I'm interested in the Gold Jhumka Earrings." class="btn btn-primary btn-sm" target="_blank"><i class="fab fa-whatsapp"></i> Enquire Now</a></div>
         </div>
         <div class="product-card fade-in-up" style="animation-delay:.2s">
           <div class="product-card-badge">Popular</div>
           <button class="product-wishlist" aria-label="Add to wishlist"><i class="far fa-heart"></i></button>
-          <div class="product-card-image">
-            <img src="https://images.unsplash.com/photo-1758995116383-f51775896add?auto=format&fit=crop&w=600&q=80" alt="Traditional Gold Bangle Set" loading="lazy" />
-          </div>
-          <div class="product-card-body">
-            <span class="product-category">Bangles</span>
-            <h3 class="product-name">Traditional Gold Bangle Set</h3>
-            <p class="product-price">Starting at <strong>₹32,000</strong></p>
-            <a href="https://wa.me/919939108252?text=Hi! I'm interested in the Traditional Gold Bangle Set." class="btn btn-primary btn-sm" target="_blank">
-              <i class="fab fa-whatsapp"></i> Enquire Now
-            </a>
-          </div>
+          <div class="product-card-image"><img src="https://images.unsplash.com/photo-1758995116383-f51775896add?auto=format&fit=crop&w=600&q=80" alt="Traditional Gold Bangle Set" loading="lazy" /></div>
+          <div class="product-card-body"><span class="product-category">Bangles</span><h3 class="product-name">Traditional Gold Bangle Set</h3><p class="product-price">Starting at <strong>₹32,000</strong></p><a href="https://wa.me/919939108252?text=Hi! I'm interested in the Traditional Gold Bangle Set." class="btn btn-primary btn-sm" target="_blank"><i class="fab fa-whatsapp"></i> Enquire Now</a></div>
         </div>
         <div class="product-card fade-in-up" style="animation-delay:.25s">
           <button class="product-wishlist" aria-label="Add to wishlist"><i class="far fa-heart"></i></button>
-          <div class="product-card-image">
-            <img src="https://images.unsplash.com/photo-1739194840257-0035eaafc61e?auto=format&fit=crop&w=600&q=80" alt="Designer Gold Mangalsutra" loading="lazy" />
-          </div>
-          <div class="product-card-body">
-            <span class="product-category">Mangalsutra</span>
-            <h3 class="product-name">Designer Gold Mangalsutra</h3>
-            <p class="product-price">Starting at <strong>₹22,000</strong></p>
-            <a href="https://wa.me/919939108252?text=Hi! I'm interested in the Designer Gold Mangalsutra." class="btn btn-primary btn-sm" target="_blank">
-              <i class="fab fa-whatsapp"></i> Enquire Now
-            </a>
-          </div>
+          <div class="product-card-image"><img src="https://images.unsplash.com/photo-1739194840257-0035eaafc61e?auto=format&fit=crop&w=600&q=80" alt="Designer Gold Mangalsutra" loading="lazy" /></div>
+          <div class="product-card-body"><span class="product-category">Mangalsutra</span><h3 class="product-name">Designer Gold Mangalsutra</h3><p class="product-price">Starting at <strong>₹22,000</strong></p><a href="https://wa.me/919939108252?text=Hi! I'm interested in the Designer Gold Mangalsutra." class="btn btn-primary btn-sm" target="_blank"><i class="fab fa-whatsapp"></i> Enquire Now</a></div>
         </div>
         <div class="product-card fade-in-up" style="animation-delay:.3s">
           <div class="product-card-badge new">New</div>
           <button class="product-wishlist" aria-label="Add to wishlist"><i class="far fa-heart"></i></button>
-          <div class="product-card-image">
-            <img src="https://images.unsplash.com/photo-1678924721537-9d7902389c8e?auto=format&fit=crop&w=600&q=80" alt="Diamond Solitaire Ring" loading="lazy" />
-          </div>
-          <div class="product-card-body">
-            <span class="product-category">Rings</span>
-            <h3 class="product-name">Diamond Solitaire Ring</h3>
-            <p class="product-price">Starting at <strong>₹28,000</strong></p>
-            <a href="https://wa.me/919939108252?text=Hi! I'm interested in the Diamond Solitaire Ring." class="btn btn-primary btn-sm" target="_blank">
-              <i class="fab fa-whatsapp"></i> Enquire Now
-            </a>
-          </div>
+          <div class="product-card-image"><img src="https://images.unsplash.com/photo-1678924721537-9d7902389c8e?auto=format&fit=crop&w=600&q=80" alt="Diamond Solitaire Ring" loading="lazy" /></div>
+          <div class="product-card-body"><span class="product-category">Rings</span><h3 class="product-name">Diamond Solitaire Ring</h3><p class="product-price">Starting at <strong>₹28,000</strong></p><a href="https://wa.me/919939108252?text=Hi! I'm interested in the Diamond Solitaire Ring." class="btn btn-primary btn-sm" target="_blank"><i class="fab fa-whatsapp"></i> Enquire Now</a></div>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- Offers Section -->
   <section class="section offers-section" id="offers">
     <div class="container">
       <div class="offers-grid">
-        <div class="offer-card glass-card fade-in-up">
-          <div class="offer-icon"><i class="fas fa-percentage"></i></div>
-          <h3>Wedding Season Offer</h3>
-          <p>Flat <strong>10% OFF</strong> on making charges for bridal jewellery sets. Limited time only!</p>
-          <a href="https://wa.me/919939108252?text=Hi! I want to know about the Wedding Season Offer." class="btn btn-primary btn-sm" target="_blank">
-            <i class="fab fa-whatsapp"></i> Know More
-          </a>
-        </div>
-        <div class="offer-card glass-card fade-in-up" style="animation-delay:.1s">
-          <div class="offer-icon"><i class="fas fa-gift"></i></div>
-          <h3>Free Gift</h3>
-          <p>Get a <strong>free silver coin</strong> with every gold jewellery purchase above ₹50,000.</p>
-          <a href="https://wa.me/919939108252?text=Hi! I want to know about the Free Gift offer." class="btn btn-primary btn-sm" target="_blank">
-            <i class="fab fa-whatsapp"></i> Know More
-          </a>
-        </div>
-        <div class="offer-card glass-card fade-in-up" style="animation-delay:.2s">
-          <div class="offer-icon"><i class="fas fa-exchange-alt"></i></div>
-          <h3>Gold Exchange</h3>
-          <p><strong>Best exchange value</strong> for your old gold jewellery. Upgrade to new designs today.</p>
-          <a href="https://wa.me/919939108252?text=Hi! I want to know about the Gold Exchange offer." class="btn btn-primary btn-sm" target="_blank">
-            <i class="fab fa-whatsapp"></i> Know More
-          </a>
-        </div>
+        <div class="offer-card glass-card fade-in-up"><div class="offer-icon"><i class="fas fa-percentage"></i></div><h3>Wedding Season Offer</h3><p>Flat <strong>10% OFF</strong> on making charges for bridal jewellery sets. Limited time only!</p><a href="https://wa.me/919939108252?text=Hi! I want to know about the Wedding Season Offer." class="btn btn-primary btn-sm" target="_blank"><i class="fab fa-whatsapp"></i> Know More</a></div>
+        <div class="offer-card glass-card fade-in-up" style="animation-delay:.1s"><div class="offer-icon"><i class="fas fa-gift"></i></div><h3>Free Gift</h3><p>Get a <strong>free silver coin</strong> with every gold jewellery purchase above ₹50,000.</p><a href="https://wa.me/919939108252?text=Hi! I want to know about the Free Gift offer." class="btn btn-primary btn-sm" target="_blank"><i class="fab fa-whatsapp"></i> Know More</a></div>
+        <div class="offer-card glass-card fade-in-up" style="animation-delay:.2s"><div class="offer-icon"><i class="fas fa-exchange-alt"></i></div><h3>Gold Exchange</h3><p><strong>Best exchange value</strong> for your old gold jewellery. Upgrade to new designs today.</p><a href="https://wa.me/919939108252?text=Hi! I want to know about the Gold Exchange offer." class="btn btn-primary btn-sm" target="_blank"><i class="fab fa-whatsapp"></i> Know More</a></div>
       </div>
     </div>
   </section>
 
-  <!-- Testimonials Section -->
   <section class="section testimonials-section" id="testimonials">
     <div class="container">
       <div class="section-header fade-in-up">
@@ -423,67 +429,24 @@
         <p class="section-desc">Hear from the families who've trusted us with their most precious moments.</p>
       </div>
       <div class="rating-banner fade-in-up">
-        <div class="rating-stars">
-          <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i>
-        </div>
-        <strong>4.5 / 5</strong>
-        <span>Based on Google Reviews</span>
+        <div class="rating-stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i></div>
+        <strong>4.5 / 5</strong><span>Based on Google Reviews</span>
       </div>
       <div class="testimonials-grid">
-        <div class="testimonial-card fade-in-up" style="animation-delay:.05s">
-          <div class="testimonial-stars">
-            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
-          </div>
-          <p class="testimonial-text">"Bought my daughter's wedding jewellery from Gahana Ghar. The quality is outstanding and the staff treated us like family. The hallmark certification gave us complete peace of mind."</p>
-          <div class="testimonial-author">
-            <div class="testimonial-avatar">S</div>
-            <div>
-              <strong>Sunita Devi</strong>
-              <small>Jamui, Bihar</small>
-            </div>
-          </div>
-        </div>
-        <div class="testimonial-card fade-in-up" style="animation-delay:.1s">
-          <div class="testimonial-stars">
-            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
-          </div>
-          <p class="testimonial-text">"Best jewellery store in Maharaj Ganj! Fair prices, genuine hallmark gold, and they helped me design a custom mangalsutra for my wedding. Highly recommended!"</p>
-          <div class="testimonial-author">
-            <div class="testimonial-avatar">R</div>
-            <div>
-              <strong>Rakesh Kumar</strong>
-              <small>Maharaj Ganj, Jamui</small>
-            </div>
-          </div>
-        </div>
-        <div class="testimonial-card fade-in-up" style="animation-delay:.15s">
-          <div class="testimonial-stars">
-            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i>
-          </div>
-          <p class="testimonial-text">"I've been buying from Gahana Ghar for years. Their gold purity is always genuine and the designs are updated every season. My go-to jeweller for every occasion!"</p>
-          <div class="testimonial-author">
-            <div class="testimonial-avatar">P</div>
-            <div>
-              <strong>Priya Singh</strong>
-              <small>Jamui, Bihar</small>
-            </div>
-          </div>
-        </div>
+        <div class="testimonial-card fade-in-up" style="animation-delay:.05s"><div class="testimonial-stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div><p class="testimonial-text">"Bought my daughter's wedding jewellery from Gahana Ghar. The quality is outstanding and the staff treated us like family. The hallmark certification gave us complete peace of mind."</p><div class="testimonial-author"><div class="testimonial-avatar">S</div><div><strong>Sunita Devi</strong><small>Jamui, Bihar</small></div></div></div>
+        <div class="testimonial-card fade-in-up" style="animation-delay:.1s"><div class="testimonial-stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div><p class="testimonial-text">"Best jewellery store in Maharaj Ganj! Fair prices, genuine hallmark gold, and they helped me design a custom mangalsutra for my wedding. Highly recommended!"</p><div class="testimonial-author"><div class="testimonial-avatar">R</div><div><strong>Rakesh Kumar</strong><small>Maharaj Ganj, Jamui</small></div></div></div>
+        <div class="testimonial-card fade-in-up" style="animation-delay:.15s"><div class="testimonial-stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i></div><p class="testimonial-text">"I've been buying from Gahana Ghar for years. Their gold purity is always genuine and the designs are updated every season. My go-to jeweller for every occasion!"</p><div class="testimonial-author"><div class="testimonial-avatar">P</div><div><strong>Priya Singh</strong><small>Jamui, Bihar</small></div></div></div>
       </div>
     </div>
   </section>
 
-  <!-- About Section -->
   <section class="section about-section" id="about">
     <div class="container">
       <div class="about-grid">
         <div class="about-visual fade-in-up">
           <div class="about-image-frame">
             <img src="https://images.unsplash.com/photo-1760786933951-ce3791011d1e?auto=format&fit=crop&w=800&q=80" alt="Gahana Ghar jewellery store display" class="about-image" />
-            <div class="about-experience-badge">
-              <span class="about-exp-number">15+</span>
-              <span class="about-exp-label">Years of Trust</span>
-            </div>
+            <div class="about-experience-badge"><span class="about-exp-number">15+</span><span class="about-exp-label">Years of Trust</span></div>
           </div>
         </div>
         <div class="about-content fade-in-up" style="animation-delay:.1s">
@@ -492,22 +455,10 @@
           <p>Gahana Ghar was founded with a simple promise — to bring authentic, hallmark-certified jewellery to the families of Jamui, Bihar. What started as a small shop in Maharaj Ganj has grown into a trusted name that thousands of families rely on for their most precious moments.</p>
           <p>Every piece in our collection is BIS hallmark certified, ensuring you receive only the finest quality gold and precious stones. Our master craftsmen blend traditional Indian artistry with modern design sensibilities to create jewellery that is both timeless and contemporary.</p>
           <div class="about-features">
-            <div class="about-feature">
-              <i class="fas fa-check-circle"></i>
-              <span>BIS Hallmark Certified</span>
-            </div>
-            <div class="about-feature">
-              <i class="fas fa-check-circle"></i>
-              <span>Transparent Gold Pricing</span>
-            </div>
-            <div class="about-feature">
-              <i class="fas fa-check-circle"></i>
-              <span>Custom Design Service</span>
-            </div>
-            <div class="about-feature">
-              <i class="fas fa-check-circle"></i>
-              <span>Lifetime Exchange Policy</span>
-            </div>
+            <div class="about-feature"><i class="fas fa-check-circle"></i><span>BIS Hallmark Certified</span></div>
+            <div class="about-feature"><i class="fas fa-check-circle"></i><span>Transparent Gold Pricing</span></div>
+            <div class="about-feature"><i class="fas fa-check-circle"></i><span>Custom Design Service</span></div>
+            <div class="about-feature"><i class="fas fa-check-circle"></i><span>Lifetime Exchange Policy</span></div>
           </div>
           <a href="#collections" class="btn btn-primary"><i class="fas fa-gem"></i> View Our Collection</a>
         </div>
@@ -515,7 +466,6 @@
     </div>
   </section>
 
-  <!-- Visit Store Section -->
   <section class="section contact-section" id="contact">
     <div class="container">
       <div class="section-header fade-in-up">
@@ -525,85 +475,37 @@
       </div>
       <div class="contact-grid">
         <div class="contact-info-card gold-card fade-in-up">
-          <div class="contact-card-header">
-            <div class="contact-logo">
-              <i class="fas fa-gem"></i>
-              <span>Gahana Ghar</span>
-            </div>
-          </div>
+          <div class="contact-card-header"><div class="contact-logo"><i class="fas fa-gem"></i><span>Gahana Ghar</span></div></div>
           <div class="contact-details">
-            <div class="contact-detail">
-              <div class="contact-detail-icon"><i class="fas fa-map-marker-alt"></i></div>
-              <div>
-                <strong>Address</strong>
-                <p>Maharaj Ganj, Maharajganj,<br />Bihar 811307</p>
-              </div>
-            </div>
-            <div class="contact-detail">
-              <div class="contact-detail-icon"><i class="fas fa-phone-alt"></i></div>
-              <div>
-                <strong>Phone</strong>
-                <p><a href="tel:+919939108252">+91 99391 08252</a></p>
-              </div>
-            </div>
-            <div class="contact-detail">
-              <div class="contact-detail-icon"><i class="fas fa-clock"></i></div>
-              <div>
-                <strong>Business Hours</strong>
-                <p>Monday – Saturday<br />9:00 AM – 9:00 PM</p>
-              </div>
-            </div>
-            <div class="contact-detail">
-              <div class="contact-detail-icon"><i class="fas fa-calendar-day"></i></div>
-              <div>
-                <strong>Sunday</strong>
-                <p>10:00 AM – 2:00 PM</p>
-              </div>
-            </div>
+            <div class="contact-detail"><div class="contact-detail-icon"><i class="fas fa-map-marker-alt"></i></div><div><strong>Address</strong><p>Maharaj Ganj, Maharajganj,<br />Bihar 811307</p></div></div>
+            <div class="contact-detail"><div class="contact-detail-icon"><i class="fas fa-phone-alt"></i></div><div><strong>Phone</strong><p><a href="tel:+919939108252">+91 99391 08252</a></p></div></div>
+            <div class="contact-detail"><div class="contact-detail-icon"><i class="fas fa-clock"></i></div><div><strong>Business Hours</strong><p>Monday – Saturday<br />9:00 AM – 9:00 PM</p></div></div>
+            <div class="contact-detail"><div class="contact-detail-icon"><i class="fas fa-calendar-day"></i></div><div><strong>Sunday</strong><p>10:00 AM – 2:00 PM</p></div></div>
           </div>
-          <a href="https://wa.me/919939108252" class="btn btn-primary btn-block" target="_blank">
-            <i class="fab fa-whatsapp"></i> Chat on WhatsApp
-          </a>
+          <a href="https://wa.me/919939108252" class="btn btn-primary btn-block" target="_blank"><i class="fab fa-whatsapp"></i> Chat on WhatsApp</a>
         </div>
         <div class="contact-map-area fade-in-up" style="animation-delay:.1s">
           <div class="map-container">
-            <iframe
-              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d57841.53849107945!2d86.12!3d25.09!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x39f0be71c3a5e4c7%3A0x3d7b0d6f7c8a5e1a!2sMaharajganj%2C%20Bihar%20811307!5e0!3m2!1sen!2sin!4v1700000000000!5m2!1sen!2sin"
-              width="100%"
-              height="100%"
-              style="border:0;"
-              allowfullscreen=""
-              loading="lazy"
-              referrerpolicy="no-referrer-when-downgrade"
-              title="Gahana Ghar Store Location">
-            </iframe>
+            <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d57841.53849107945!2d86.12!3d25.09!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x39f0be71c3a5e4c7%3A0x3d7b0d6f7c8a5e1a!2sMaharajganj%2C%20Bihar%20811307!5e0!3m2!1sen!2sin!4v1700000000000!5m2!1sen!2sin" width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="Gahana Ghar Store Location"></iframe>
           </div>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- WhatsApp FAB -->
   <a href="https://wa.me/919939108252?text=Hi! I'd like to know more about your jewellery collection." class="whatsapp-fab" target="_blank" aria-label="Chat on WhatsApp">
     <i class="fab fa-whatsapp"></i>
     <span class="whatsapp-fab-tooltip">Chat with us!</span>
   </a>
 
-  <!-- Back to Top -->
-  <button class="back-to-top" id="backToTop" aria-label="Back to top">
-    <i class="fas fa-arrow-up"></i>
-  </button>
+  <button class="back-to-top" id="backToTop" aria-label="Back to top"><i class="fas fa-arrow-up"></i></button>
 
-  <!-- Footer -->
   <footer class="footer">
     <div class="footer-top">
       <div class="container">
         <div class="footer-grid">
           <div class="footer-brand">
-            <a href="#hero" class="logo footer-logo">
-              <span class="logo-icon"><i class="fas fa-gem"></i></span>
-              <span class="logo-text">Gahana<span class="logo-accent">Ghar</span></span>
-            </a>
+            <a href="#hero" class="logo footer-logo"><span class="logo-icon"><i class="fas fa-gem"></i></span><span class="logo-text">Gahana<span class="logo-accent">Ghar</span></span></a>
             <p>Trusted hallmark jewellery store in Maharaj Ganj, Jamui, Bihar. Crafting timeless pieces for over 15 years.</p>
             <div class="footer-social">
               <a href="https://wa.me/919939108252" target="_blank" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
@@ -636,21 +538,10 @@
           </div>
           <div class="footer-contact">
             <h4>Contact Us</h4>
-            <div class="footer-contact-item">
-              <i class="fas fa-map-marker-alt"></i>
-              <span>Maharaj Ganj, Maharajganj, Bihar 811307</span>
-            </div>
-            <div class="footer-contact-item">
-              <i class="fas fa-phone-alt"></i>
-              <a href="tel:+919939108252">+91 99391 08252</a>
-            </div>
-            <div class="footer-contact-item">
-              <i class="fas fa-clock"></i>
-              <span>Mon–Sat: 9 AM – 9 PM</span>
-            </div>
-            <a href="https://wa.me/919939108252" class="btn btn-primary btn-sm footer-wa-btn" target="_blank">
-              <i class="fab fa-whatsapp"></i> WhatsApp Us
-            </a>
+            <div class="footer-contact-item"><i class="fas fa-map-marker-alt"></i><span>Maharaj Ganj, Maharajganj, Bihar 811307</span></div>
+            <div class="footer-contact-item"><i class="fas fa-phone-alt"></i><a href="tel:+919939108252">+91 99391 08252</a></div>
+            <div class="footer-contact-item"><i class="fas fa-clock"></i><span>Mon–Sat: 9 AM – 9 PM</span></div>
+            <a href="https://wa.me/919939108252" class="btn btn-primary btn-sm footer-wa-btn" target="_blank"><i class="fab fa-whatsapp"></i> WhatsApp Us</a>
           </div>
         </div>
       </div>
@@ -663,6 +554,28 @@
     </div>
   </footer>
 
-  <script src="js/script.js"></script>
+  <script>
+window.addEventListener('load',function(){var p=document.getElementById('preloader');setTimeout(function(){p.classList.add('hidden');document.body.style.overflow='';initCountUp()},800)});
+var navbar=document.getElementById('navbar');
+window.addEventListener('scroll',function(){window.pageYOffset>50?navbar.classList.add('scrolled'):navbar.classList.remove('scrolled')});
+var sections=document.querySelectorAll('section[id]'),navLinks=document.querySelectorAll('.nav-link');
+function updateActiveNav(){var s=window.pageYOffset+100;sections.forEach(function(sec){var t=sec.offsetTop,h=sec.offsetHeight,id=sec.getAttribute('id');if(s>=t&&s<t+h)navLinks.forEach(function(l){l.classList.remove('active');l.getAttribute('href')==='#'+id&&l.classList.add('active')})})}
+window.addEventListener('scroll',updateActiveNav);
+var navToggle=document.getElementById('navToggle'),navLinksEl=document.getElementById('navLinks'),overlay=document.getElementById('mobileMenuOverlay');
+function toggleMenu(){navToggle.classList.toggle('active');navLinksEl.classList.toggle('active');overlay.classList.toggle('active');document.body.style.overflow=navLinksEl.classList.contains('active')?'hidden':''}
+navToggle.addEventListener('click',toggleMenu);overlay.addEventListener('click',toggleMenu);
+navLinksEl.querySelectorAll('.nav-link').forEach(function(l){l.addEventListener('click',function(){navLinksEl.classList.contains('active')&&toggleMenu()})});
+var observer=new IntersectionObserver(function(entries){entries.forEach(function(e){e.isIntersecting&&(e.target.classList.add('visible'),observer.unobserve(e.target))})},{threshold:.1,rootMargin:'0px 0px -40px 0px'});
+document.querySelectorAll('.fade-in-up').forEach(function(el){observer.observe(el)});
+function initCountUp(){var c=document.querySelectorAll('[data-count]'),co=new IntersectionObserver(function(entries){entries.forEach(function(e){if(e.isIntersecting){animateCount(e.target,parseInt(e.target.getAttribute('data-count')));co.unobserve(e.target)}})},{threshold:.5});c.forEach(function(el){co.observe(el)})}
+function animateCount(el,target){var d=2e3,st=performance.now();function up(ct){var el2=ct-st,p=Math.min(el2/d,1),e=1-Math.pow(1-p,3),cur=Math.floor(e*target);el.textContent=target>=1e3?cur.toLocaleString('en-IN'):cur;p<1?requestAnimationFrame(up):el.textContent=target>=1e3?target.toLocaleString('en-IN'):target}requestAnimationFrame(up)}
+document.querySelectorAll('.product-wishlist').forEach(function(b){b.addEventListener('click',function(e){e.preventDefault();b.classList.toggle('active');var i=b.querySelector('i');b.classList.contains('active')?(i.classList.remove('far'),i.classList.add('fas')):(i.classList.remove('fas'),i.classList.add('far'))})});
+var btt=document.getElementById('backToTop');
+window.addEventListener('scroll',function(){window.pageYOffset>400?btt.classList.add('visible'):btt.classList.remove('visible')});
+btt.addEventListener('click',function(){window.scrollTo({top:0,behavior:'smooth'})});
+document.querySelectorAll('a[href^="#"]').forEach(function(a){a.addEventListener('click',function(e){e.preventDefault();var t=document.querySelector(this.getAttribute('href'));t&&t.scrollIntoView({behavior:'smooth',block:'start'})})});
+document.querySelectorAll('.btn').forEach(function(b){b.addEventListener('click',function(e){var r=document.createElement('span'),rc=this.getBoundingClientRect(),sz=Math.max(rc.width,rc.height),x=e.clientX-rc.left-sz/2,y=e.clientY-rc.top-sz/2;r.style.cssText='position:absolute;width:'+sz+'px;height:'+sz+'px;left:'+x+'px;top:'+y+'px;background:rgba(255,255,255,.3);border-radius:50%;transform:scale(0);animation:ripple .6s linear;pointer-events:none';this.appendChild(r);setTimeout(function(){r.remove()},600)})});
+var rs=document.createElement('style');rs.textContent='@keyframes ripple{to{transform:scale(4);opacity:0}}';document.head.appendChild(rs);
+  </script>
 </body>
 </html>
